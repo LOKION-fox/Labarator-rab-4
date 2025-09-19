@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body, html, #root { margin: 0; height: 100%; font-family: system-ui, Arial, sans-serif; }
+a { text-decoration: none; }
+button { cursor: pointer; }
+.page { padding-bottom: 40px; }
+
